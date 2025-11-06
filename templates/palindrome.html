@@ -1,0 +1,150 @@
+{% extends 'inheritance.html' %}
+{% load static %}
+
+{% block tittle %}
+<title>Palindrome</title>
+{% endblock %}
+
+{% block body-block %}
+<style>
+    body {
+        background-image: url("{% static 'images/child.png' %}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow-x: hidden;
+    }
+
+    .container-box {
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        margin-top: 80px;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .form-card, .code-card {
+        background-color: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        width: 40%;
+        padding: 30px;
+        text-align: center;
+        min-height: 400px;
+    }
+
+    h1 {
+        font-weight: bold;
+        color: #212529;
+    }
+
+    /* Carousel or Slide Styling */
+    .carousel {
+        position: relative;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .carousel-inner {
+        overflow: hidden;
+        border-radius: 15px;
+    }
+
+    .carousel img {
+        width: 100%;
+        height: 300px;
+        object-fit: contain;
+        border-radius: 15px;
+        background: #f8f9fa;
+    }
+
+    .carousel-item p {
+        font-weight: 500;
+        margin-top: 10px;
+    }
+
+    .alert-box {
+        margin-top: 20px;
+    }
+
+    footer {
+        margin-top: 50px;
+        border-top: 2px solid #444;
+    }
+
+    @media (max-width: 992px) {
+        .form-card, .code-card {
+            width: 90%;
+        }
+        .container-box {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+
+<!-- Content Container -->
+<div class="container-box">
+
+    <!-- FORM CARD -->
+    <div class="form-card">
+        <h1>Palindrome</h1>
+        <form action="" method="POST">
+            {% csrf_token %}
+            <label for="nu" class="form-label mt-3">Enter Number:</label>
+            <input type="text" name="nu" id="nu" class="form-control w-75 m-auto" placeholder="Type a number">
+            <input type="submit" value="Check" class="btn bg-dark mt-4 text-white">
+        </form>
+         <form action="{% url 'app:CheckNumbers' %}">
+            <button class="btn btn-outline-danger  px-4 mt-4 " style="margin-left: 350px;"> 🏡 Home</button>
+        </form> 
+
+        {% if result %}
+        <div class="alert alert-dark text-center alert-box">
+            <strong>{{ result }}</strong>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- CODE SLIDER CARD -->
+    <div class="code-card">
+        <h3 class="mb-3">Code I Used</h3>
+        <div id="codeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="{% static 'images/palycode.png' %}" alt="Django Code">
+                    <p class="mt-2">Django Code</p>
+                </div>
+                <div class="carousel-item">
+                    <img src="{% static 'images/palindromepy.png' %}" alt="Python Code">
+                    <p class="mt-2">Python Code</p>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#codeCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#codeCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer bg-dark text-white p-2 text-center btm">
+    © 2025 Rahul. All Rights Reserved.
+</footer>
+
+<!-- ✅ Include Bootstrap JS Bundle for Carousel -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+{% endblock %}

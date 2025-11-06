@@ -1,0 +1,236 @@
+{% extends 'inheritance.html' %}
+{% load static %}
+{% block body-block %}
+<style>
+    .bg {
+    background-image: url("{% static 'images/bg.jpeg' %}");
+    
+      }
+    .btm{
+            margin-top: 73px;
+        }
+</style>
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/evenorodd.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:evenorodd' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/factors.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:factors' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/reverse.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:reverse' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/palindrome.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+               <form action="{% url 'app:palindrome' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/armstrong.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+               <form action="{% url 'app:armstrong' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/disarium.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                 <form action="{% url 'app:disarium' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/prime.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:prime' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+       <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/strong.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+               <form action="{% url 'app:strong' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/perfect.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                 <form action="{% url 'app:perfect' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/neon.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:neon' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+       <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/spy.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:spy' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/happy.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                 <form action="{% url 'app:happy' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/composite.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:composite' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+       <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/binarytodecimal.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:binarytodecimal' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/decimaltobinary.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:decimaltobinary' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="d-flex justify-content-evenly">
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/evil.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:evilorodious' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/palyprime.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:palyprime' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card w-25 mt-5">
+            <div class="card-header">
+                <img class="card-img-top" src="{% static 'images/emirp.png' %}" alt="">
+            </div>
+            <div class="card-body text-center">
+                <form action="{% url 'app:emirp' %}">
+                    <button class="btn bg-dark text-white px-4">Click</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+
+     <footer class="footer bg-dark text-white p-2 text-center btm ">
+           © 2025 Rahul. All Rights Reserved.
+    </footer>
+
+    
+{% endblock%}
